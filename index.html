@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Portfolio</title>
+
+  <link rel="stylesheet" href="style.css">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+
+<nav>
+  <div class="logo">My Portfolio</div>
+  <ul>
+    <li><a class="nav-link active" data-index="0">Home</a></li>
+    <li><a class="nav-link" data-index="1">Biodata</a></li>
+    <li><a class="nav-link" data-index="2">Grades</a></li>
+    <li><a class="nav-link" data-index="3">Project</a></li>
+    <li><a class="nav-link" data-index="4">Contact</a></li>
+  </ul>
+</nav>
+
+<div class="wrapper">
+
+<section class="hero">
+  <div class="container hero-content">
+    <div class="hero-text">
+      <h1>I am <span class="name-highlight">Ramadan</span></h1>
+
+      <div class="title-circle">
+        <span id="changing-text"></span>
+      </div>
+
+      <p class="hero-desc">
+        I am a Software Engineering student with a strong interest in
+        modern web and mobile application development. I focus on
+        clean UI design, application performance, and optimal user experience.
+      </p>
+
+      <div class="hero-buttons">
+        <button class="btn-primary">Portfolio</button>
+        <button class="btn-outline">Contact</button>
+      </div>
+    </div>
+
+    <div class="hero-image">
+      <div class="hero-image-frame">
+        <img src="images/profile1.jpg" alt="Profile">
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="container biodata-container">
+    <div class="biodata-photo">
+      <img src="images/profile2.jpg" alt="Profile">
+    </div>
+
+    <div class="biodata-form">
+      <h2>Biodata</h2>
+
+      <div class="form-row"><label>Name</label><div class="value">Ramadan</div></div>
+      <div class="form-row"><label>Student ID</label><div class="value">123456789</div></div>
+      <div class="form-row"><label>Class</label><div class="value">XII RPL 1</div></div>
+      <div class="form-row"><label>Major</label><div class="value">Software Engineering</div></div>
+      <div class="form-row"><label>Email</label><div class="value">ramadan@gmail.com</div></div>
+      <div class="form-row"><label>Phone</label><div class="value">08123456789</div></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="container table-container">
+    <h2>Academic Grades</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>Subject</th>
+          <th>Sem 1</th>
+          <th>Sem 2</th>
+          <th>Sem 3</th>
+          <th>Sem 4</th>
+          <th>Sem 5</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td>Basic Programming</td><td>88</td><td>89</td><td>90</td><td>91</td><td>92</td></tr>
+        <tr><td>Database</td><td>85</td><td>87</td><td>89</td><td>90</td><td>91</td></tr>
+        <tr><td>Web Programming</td><td>86</td><td>88</td><td>90</td><td>92</td><td>93</td></tr>
+        <tr><td>Object-Oriented Programming</td><td>84</td><td>86</td><td>88</td><td>90</td><td>91</td></tr>
+        <tr><td>UI/UX</td><td>87</td><td>88</td><td>89</td><td>90</td><td>92</td></tr>
+        <tr><td>Basic Networking</td><td>83</td><td>85</td><td>87</td><td>88</td><td>89</td></tr>
+        <tr><td>PKK (Entrepreneurship)</td><td>85</td><td>86</td><td>87</td><td>88</td><td>90</td></tr>
+        <tr><td>Mathematics</td><td>80</td><td>82</td><td>84</td><td>86</td><td>88</td></tr>
+        <tr><td>English</td><td>82</td><td>83</td><td>85</td><td>87</td><td>88</td></tr>
+        <tr><td>Indonesian Language</td><td>84</td><td>85</td><td>86</td><td>87</td><td>89</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section>
+  <div class="container portfolio-container">
+    <h2>Project</h2>
+    <div class="cards">
+      <div class="card">
+        <img src="images/project1.png">
+        <h3>Mini SIAKAD</h3>
+        <br>
+        <p>This project is a web-based school management system used to manage student data, teachers, subjects, and grades. The application includes a login system with different roles such as admin, teacher, and student.</p>
+      </div>
+      <div class="card">
+        <img src="images/project2.png">
+        <h3>Mini Udemy</h3>
+        <br>
+        <p>This project is an online learning platform that allows instructors to create and manage courses. Students can register, log in, and enroll in available courses within the system.</p>
+      </div>
+      <div class="card">
+        <img src="images/project3.jpg">
+        <h3>Inventory Management System</h3>
+        <br>
+        <p>This project is an inventory management system used to manage stock items in a store or company. Admin and staff can record incoming and outgoing goods in a structured manner.</p>
+      </div>
+      <div class="card">
+        <img src="images/project4.jpg">
+        <h3>Project Management Application</h3>
+        <br>
+        <p>This project is a team-based task management application that allows users to create projects and assign tasks. Each task can be assigned to specific members with statuses such as To Do, Doing, and Done.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="container contact-container">
+    <h2>Contact Me</h2>
+    <p>Email: email@gmail.com</p>
+    <p>Phone: 08123456789</p>
+    <div class="social-icons">
+      <i class="fab fa-instagram"></i>
+      <i class="fab fa-github"></i>
+      <i class="fab fa-linkedin"></i>
+      <i class="fab fa-whatsapp"></i>
+      <i class="fab fa-facebook"></i>
+      <i class="fab fa-twitter"></i>
+    </div>
+  </div>
+</section>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
